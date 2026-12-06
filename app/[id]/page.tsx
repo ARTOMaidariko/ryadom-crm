@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { deleteRequest, updateRequest } from "@/app/actions";
-import { RequestFields } from "@/app/new/page";
+import { RequestFields } from "@/app/request-fields";
 import { prisma } from "@/lib/prisma";
 
 type Search = Promise<{ error?: string; notice?: string }>;
