@@ -11,7 +11,7 @@ export const statusLabels: Record<(typeof statuses)[number], string> = {
 
 export const requestSchema = z.object({
   childAge: z.coerce.number().int("Возраст должен быть целым числом").min(4, "Возраст ребёнка — от 4 лет").max(12, "Возраст ребёнка — до 12 лет"),
-  district: z.string().min(2, "Укажите район или школу").max(120, "Слишком длинное название района"),
+  district: z.string().trim().min(2, "Укажите район или школу").max(120, "Слишком длинное название района"),
   convenientTime: z.string().trim().min(2, "Укажите удобное время").max(120, "Слишком длинное значение времени"),
   contactMethod: z.string().trim().min(2, "Укажите способ связи").max(120, "Слишком длинный способ связи"),
   status: z.enum(statuses, { error: "Выберите статус из списка" }),
