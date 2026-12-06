@@ -65,3 +65,16 @@ Next.js, React, TypeScript, PostgreSQL, Prisma и Zod. `prisma` и `@prisma/clie
 npm.cmd run typecheck
 npm.cmd run build
 ```
+
+## Перенос в SourceCraft
+
+1. В SourceCraft создайте новый пустой репозиторий `ryadom-crm` и скопируйте HTTPS-адрес из кнопки **Clone**.
+2. Откройте эту папку в VS Code и выполните в терминале из корня проекта (подставьте адрес своего репозитория вместо `ORG/REPO`):
+
+   ```powershell
+   git remote add origin "https://git@git.sourcecraft.dev/ORG/REPO.git"
+   git push -u origin main
+   git push origin feature/crm-yadro
+   ```
+
+3. Проверьте в SourceCraft, что доступны обе ветки и история коммитов. Перед отправкой преподавателю завершите запуск с PostgreSQL, повторите сценарий из `Plan.md` и добавьте в README реальную ссылку на видеодемонстрацию.
